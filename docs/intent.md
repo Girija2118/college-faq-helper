@@ -28,7 +28,7 @@ The app should provide:
 - Use approved college FAQ information only.
 - Do not use student personal data.
 
-Approved by: __mam________
+Approved by: _shanmugapriya M_______
 
 Date: _____28/12/2026
 _____
